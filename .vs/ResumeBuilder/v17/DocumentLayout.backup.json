@@ -1,0 +1,103 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\projects\\ResumeBuilder-C#\\ResumeBuilder\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{33938F85-7E0D-459C-BFA7-2E804DE5AEBD}|ResumeBuilder\\ResumeBuilder.csproj|d:\\projects\\resumebuilder-c#\\resumebuilder\\resumebuilder\\geminiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33938F85-7E0D-459C-BFA7-2E804DE5AEBD}|ResumeBuilder\\ResumeBuilder.csproj|solutionrelative:resumebuilder\\geminiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33938F85-7E0D-459C-BFA7-2E804DE5AEBD}|ResumeBuilder\\ResumeBuilder.csproj|d:\\projects\\resumebuilder-c#\\resumebuilder\\resumebuilder\\services\\pdfservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33938F85-7E0D-459C-BFA7-2E804DE5AEBD}|ResumeBuilder\\ResumeBuilder.csproj|solutionrelative:resumebuilder\\services\\pdfservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33938F85-7E0D-459C-BFA7-2E804DE5AEBD}|ResumeBuilder\\ResumeBuilder.csproj|d:\\projects\\resumebuilder-c#\\resumebuilder\\resumebuilder\\ui\\resumebuilderui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33938F85-7E0D-459C-BFA7-2E804DE5AEBD}|ResumeBuilder\\ResumeBuilder.csproj|solutionrelative:resumebuilder\\ui\\resumebuilderui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33938F85-7E0D-459C-BFA7-2E804DE5AEBD}|ResumeBuilder\\ResumeBuilder.csproj|d:\\projects\\resumebuilder-c#\\resumebuilder\\resumebuilder\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33938F85-7E0D-459C-BFA7-2E804DE5AEBD}|ResumeBuilder\\ResumeBuilder.csproj|solutionrelative:resumebuilder\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33938F85-7E0D-459C-BFA7-2E804DE5AEBD}|ResumeBuilder\\ResumeBuilder.csproj|d:\\projects\\resumebuilder-c#\\resumebuilder\\resumebuilder\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33938F85-7E0D-459C-BFA7-2E804DE5AEBD}|ResumeBuilder\\ResumeBuilder.csproj|solutionrelative:resumebuilder\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PdfService.cs",
+              "DocumentMoniker": "D:\\projects\\ResumeBuilder-C#\\ResumeBuilder\\ResumeBuilder\\Services\\PdfService.cs",
+              "RelativeDocumentMoniker": "ResumeBuilder\\Services\\PdfService.cs",
+              "ToolTip": "D:\\projects\\ResumeBuilder-C#\\ResumeBuilder\\ResumeBuilder\\Services\\PdfService.cs",
+              "RelativeToolTip": "ResumeBuilder\\Services\\PdfService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEAAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T19:09:29.921Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GeminiService.cs",
+              "DocumentMoniker": "D:\\projects\\ResumeBuilder-C#\\ResumeBuilder\\ResumeBuilder\\GeminiService.cs",
+              "RelativeDocumentMoniker": "ResumeBuilder\\GeminiService.cs",
+              "ToolTip": "D:\\projects\\ResumeBuilder-C#\\ResumeBuilder\\ResumeBuilder\\GeminiService.cs",
+              "RelativeToolTip": "ResumeBuilder\\GeminiService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAwAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-17T09:20:08.496Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ResumeBuilderUI.cs",
+              "DocumentMoniker": "D:\\projects\\ResumeBuilder-C#\\ResumeBuilder\\ResumeBuilder\\UI\\ResumeBuilderUI.cs",
+              "RelativeDocumentMoniker": "ResumeBuilder\\UI\\ResumeBuilderUI.cs",
+              "ToolTip": "D:\\projects\\ResumeBuilder-C#\\ResumeBuilder\\ResumeBuilder\\UI\\ResumeBuilderUI.cs",
+              "RelativeToolTip": "ResumeBuilder\\UI\\ResumeBuilderUI.cs",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAkwBEAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T15:29:22.027Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\projects\\ResumeBuilder-C#\\ResumeBuilder\\ResumeBuilder\\Program.cs",
+              "RelativeDocumentMoniker": "ResumeBuilder\\Program.cs",
+              "ToolTip": "D:\\projects\\ResumeBuilder-C#\\ResumeBuilder\\ResumeBuilder\\Program.cs",
+              "RelativeToolTip": "ResumeBuilder\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T14:57:49.766Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\projects\\ResumeBuilder-C#\\ResumeBuilder\\ResumeBuilder\\Form1.cs",
+              "RelativeDocumentMoniker": "ResumeBuilder\\Form1.cs",
+              "ToolTip": "D:\\projects\\ResumeBuilder-C#\\ResumeBuilder\\ResumeBuilder\\Form1.cs",
+              "RelativeToolTip": "ResumeBuilder\\Form1.cs",
+              "ViewState": "AgIAAKAAAAAAAAAAAAAowLIAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T14:30:53.377Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
